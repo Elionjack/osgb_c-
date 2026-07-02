@@ -1,0 +1,30 @@
+# Build output
+out/
+build/
+vcpkg_installed/
+
+# VS
+.vs/
+*.user
+*.suo
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+_temp_enc.jpg
